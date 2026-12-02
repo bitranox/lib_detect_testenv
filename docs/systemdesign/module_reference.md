@@ -238,7 +238,7 @@ if lib_detect_testenv check --quiet; then
 fi
 ```
 
-**Location:** src/lib_detect_testenv/cli.py:99
+**Location:** src/lib_detect_testenv/cli.py:135
 
 ---
 
@@ -250,7 +250,7 @@ fi
 
 **Flags:** Same as check command
 
-**Location:** src/lib_detect_testenv/cli.py:141
+**Location:** src/lib_detect_testenv/cli.py:177
 
 ---
 
@@ -262,7 +262,7 @@ fi
 
 **Flags:** Same as check command
 
-**Location:** src/lib_detect_testenv/cli.py:183
+**Location:** src/lib_detect_testenv/cli.py:219
 
 ---
 
@@ -277,7 +277,7 @@ fi
 - `--arg-string TEXT`: Check custom argument string
 - `--test-only`: Check only for `setup.py test` (not just setup.py)
 
-**Location:** src/lib_detect_testenv/cli.py:225
+**Location:** src/lib_detect_testenv/cli.py:261
 
 ---
 
@@ -287,7 +287,7 @@ fi
 
 **Use Case:** Testing CLI functionality, smoke tests.
 
-**Location:** src/lib_detect_testenv/cli.py:281
+**Location:** src/lib_detect_testenv/cli.py:317
 
 ---
 
@@ -297,7 +297,7 @@ fi
 
 **Use Case:** Testing error handling, traceback display.
 
-**Location:** src/lib_detect_testenv/cli.py:291
+**Location:** src/lib_detect_testenv/cli.py:329
 
 ---
 
@@ -305,7 +305,7 @@ fi
 
 **Purpose:** Display package metadata (name, version, author, etc.).
 
-**Location:** src/lib_detect_testenv/cli.py:94
+**Location:** src/lib_detect_testenv/cli.py:129
 
 ---
 

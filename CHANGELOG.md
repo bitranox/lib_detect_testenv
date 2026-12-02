@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- The CLI decides the traceback from the `--traceback/--no-traceback` flag as click parses it, the
+  last one winning. `main()` used to scan the raw arguments for `--no-traceback`, so
+  `--no-traceback --traceback fail` hid the traceback, an option value spelled `--no-traceback`
+  turned it off, and `main([])` read the interpreter's own arguments.
+- A usage error (unknown command or option) prints click's message and exits 2. It used to be
+  printed as an exception, with a traceback unless `--no-traceback` was given, and exit 1.
 - `notebooks/Quickstart.ipynb` installs the checkout it runs in, so CI's "Execute notebooks" job
   tests the commit under test. It used to install `git+https://github.com/...` every time, which is
   the pushed default branch, so a pull request's notebook run tested the code already there.
