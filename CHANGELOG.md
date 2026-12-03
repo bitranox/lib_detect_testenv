@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.9] - 2026-12-03
+
 ### Changed
 
 - The package builds with `hatchling>=1.33.0`, the version the dev extra and the packaging test
