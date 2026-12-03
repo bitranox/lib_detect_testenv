@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The package builds with `hatchling>=1.33.0`, the version the dev extra and the packaging test
+  already use; the build pin was `>=1.27.0,<1.28`, so wheels and the test were built by different
+  hatchling versions.
+
 ## [3.0.8] - 2026-12-02
 
 ### Fixed
