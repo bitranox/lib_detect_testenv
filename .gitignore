@@ -178,3 +178,6 @@ pdm.lock
 
 # Python virtual environments (managed by bmk)
 .venv*/
+
+# Machine-local working notes, not part of the published repo
+/CLAUDE.md
